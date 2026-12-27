@@ -25,6 +25,7 @@ The folder **`data`** also contains:
 - `boundary_xy.txt`: polygon that limits the region where the bathymetry is estimated, a rectangle of 700 m x 400 m.
 - `parameters.json`: parameters of the software.
 - `videos4dates.json`: videos used to obtain the bathymetry of each date.
+- **`ground_truth`**: reference bathymetry (Ground Truth) to be compared with the estimated ones. There is one file `<date>_GT_xyz.txt` for each date, with the `x`, `y` and `z` coordinates of the points. The five files are identical, since all the dates correspond to the same scene.
 
 ## Dates
 
@@ -48,7 +49,7 @@ python example.py
 
 or open `example_notebook.ipynb` to run the steps one by one. Two folders are created here:
 
-- **`output`**: bathymetries, before and after the Kalman filter, and their plots.
+- **`output`**: bathymetries, before and after the Kalman filter, and their plots, which include the difference with the Ground Truth.
 - **`scratch`**: auxiliary files, which can be deleted at the end.
 
 With the parameters of the example (`overwrite = true`), both folders are deleted and created again in each run.
