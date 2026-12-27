@@ -221,7 +221,7 @@ The following parameters need to be set in the `parameters.json` file:
 | `candes_iterations` | iterations robust algorithm | 50 | 40-80 | _-_ |
 | `decomposition_method` | type of mode decomposition  | DMD | DMD or EOF |  |
 | `DMD_rank` | number of DMD modes | 6 | 4-10 | _-_ |
-| `EOF_min_variance` | minimun variance of the EOF modes | 0.025 | 0.010-0.100 | _-_ |
+| `EOF_variance` | minimun variance of the EOF modes | 0.025 | 0.010-0.100 | _-_ |
 
 If `candes_iterations=0` Robust PCA is not performed.
 
